@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD 绘图与交付核验"
+  short_description: "按已确认的尺寸修改二维 CAD 图纸，核对局部变更、标注和交付文件"
+  default_prompt: "请用 $cad-drafting-workflow 核对底图和尺寸，完成指定区域修改并检查交付文件。"
