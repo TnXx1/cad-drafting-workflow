@@ -1,4 +1,4 @@
 interface:
-  display_name: "CAD 绘图与交付核验"
-  short_description: "按已确认的尺寸修改二维 CAD 图纸，核对局部变更、标注和交付文件"
-  default_prompt: "请用 $cad-drafting-workflow 核对底图和尺寸，完成指定区域修改并检查交付文件。"
+  display_name: "AI CAD 制图工具合集"
+  short_description: "从草图、尺寸表或已有图纸开始，按需绘图、改图、批量出图并核对结果"
+  default_prompt: "使用 $cad-drafting-workflow，根据我的资料选择制图步骤，保留已确认的尺寸和布局，交付可编辑图纸、预览和核对结果。"
